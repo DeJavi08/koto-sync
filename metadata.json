@@ -1,0 +1,6 @@
+{
+  "name": "KotoSync",
+  "description": "Local-first music library and Apple Music-style synchronized karaoke player with FLAC metadata extraction, multi-layer LRC lyrics, and dynamic aspect-ratio TV opening video morphing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
