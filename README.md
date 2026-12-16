@@ -1,3 +1,4 @@
+
 <div align="center">
 
   <img src="public/icon.svg" alt="KotoSync Logo" width="110" height="110" />
@@ -19,6 +20,7 @@
 
   <p>
     <a href="#-live-demo">Demo</a> •
+    <a href="#-sample-media-pack">Sample Media</a> •
     <a href="#-fitur-utama">Fitur Utama</a> •
     <a href="#-instalasi--menjalankan-lokal">Instalasi</a> •
     <a href="#-struktur-folder--configyml">Konfigurasi YAML</a> •
@@ -34,6 +36,15 @@
 Tonton pratinjau langsung transisi morphing rasio aspek video TV Opening (`1:1` Cover Art ↔ `4:3` / `16:9` Video) serta sinkronisasi lirik multi-lapisan di **KotoSync**:
 
 https://github.com/user-attachments/assets/c921c848-b86e-4c87-8d83-16d47a34f78a
+
+---
+
+## 📦 Sample Media Pack
+
+Ingin langsung mencoba KotoSync persis seperti yang ditampilkan pada video demo di atas? Unduh paket media contoh yang berisi koleksi lengkap **Full Lagu Opening + Video TV Opening *Naruto* & *Naruto Shippuden*** beserta konfigurasi siap pakai:
+
+- **Download via MediaFire**: [Naruto_Opening_-_Media_Files.zip](https://www.mediafire.com/file/wbnfwevjc66z6fn/Naruto_Opening_-_Media_Files.zip/file)
+- **Cara Penggunaan**: Ekstrak file `.zip`, buka aplikasi **KotoSync**, lalu pilih folder hasil ekstraksi melalui tombol pemilihan folder lokal.
 
 ---
 
@@ -186,18 +197,14 @@ DeJavi08/koto-sync/
 └── index.html
 
 ```
+
 ---
 
 ## 👨‍💻 Author
 
 **DeJavi08**
 
-- GitHub: [@DeJavi08](https://github.com/DeJavi08)
-- Repositori: [koto-sync](https://github.com/DeJavi08/koto-sync)
+* GitHub: [@DeJavi08](https://github.com/DeJavi08)
+* Repositori: [koto-sync](https://github.com/DeJavi08/koto-sync)
 
 ---
-
-<div align="center">
-  <p>Dibuat dengan ❤️ untuk pecinta musik & anime</p>
-  <p>⭐ Jangan lupa beri bintang jika proyek ini bermanfaat!</p>
-</div>
